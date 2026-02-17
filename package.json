@@ -36,16 +36,25 @@
   "devDependencies": {
     "@types/node": "^22",
     "bumpp": "^10.2.3",
-    "rollup": "^4.49.0",
-    "shadcn-vue": "^2.2.0",
-    "tsdown": "^0.14.2",
-    "typescript": "^5.9.2",
-    "zod": "^3"
+    "tsdown": "^0.20.3",
+    "typescript": "^5.9.2"
   },
   "dependencies": {
-    "change-case": "^5.4.4"
+    "change-case": "^5.4.4",
+    "glob": "^13.0.4",
+    "vite": "^7.3.1",
+    "zod": "^3.25.76"
   },
   "peerDependencies": {
-    "vite": "^7"
+    "rollup": "^4",
+    "shadcn-vue": "^2"
+  },
+  "peerDependenciesMeta": {
+    "rollup": {
+      "optional": true
+    },
+    "shadcn-vue": {
+      "optional": true
+    }
   }
 }
