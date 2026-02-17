@@ -25,9 +25,13 @@
   "publishConfig": {
     "access": "public"
   },
+  "workspaces": [
+    "playground"
+  ],
   "scripts": {
     "build": "tsdown",
-    "dev": "tsdown --watch"
+    "dev": "tsdown --watch",
+    "preview": "vite playground"
   },
   "devDependencies": {
     "@types/node": "^22",
